@@ -88,3 +88,149 @@ Smart Water Tank Management is an IoT project designed to monitor water levels u
 
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Water Tank Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">💧 Smart Tank</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#control">Pump Control</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Smart Water Tank Management System</h1>
+
+    <p>
+        IoT Based Water Monitoring and Pump Control System
+    </p>
+
+    <p>
+        Monitor water level, control the pump, and receive
+        notifications directly on your phone.
+    </p>
+
+    <a href="#dashboard" class="main-button">
+        View Dashboard
+    </a>
+</section>
+
+<section id="dashboard" class="section">
+
+    <h2>Water Tank Dashboard</h2>
+
+    <div class="dashboard-grid">
+
+        <div class="card">
+
+<section id="settings" class="section">
+
+    <h2>Water Level Settings</h2>
+
+    <div class="card">
+
+        <h3>Set Notification Level</h3>
+
+        <p>Choose the water level at which you want to receive an alert.</p>
+
+        <label for="targetLevel">Alert Level (%)</label>
+
+        <input
+            type="number"
+            id="targetLevel"
+            value="80"
+            min="1"
+            max="100"
+        >
+
+        <button onclick="saveTargetLevel()">
+            SAVE SETTINGS
+        </button>
+
+        <p>Current Alert Level: <span id="targetDisplay">80%</span></p>
+
+    </div>
+
+</section>
+
+<section id="notifications" class="section">
+
+    <h2>Notifications</h2>
+
+    <div class="card">
+
+        <h3>Phone Notifications</h3>
+
+        <p id="notificationStatus">
+            Enable notifications to receive water tank alerts.
+        </p>
+
+        <button onclick="enableNotifications()">
+            ENABLE NOTIFICATIONS
+        </button>
+
+    </div>
+</section>
+<div class="card alert-card">
+
+    <h3>System Alerts</h3>
+
+    <p id="alertMessage">
+        System is waiting for sensor data.
+    </p>
+
+</div>
+
+</section>
+
+<section id="about" class="section">
+
+    <h2>About The Project</h2>
+
+    <div class="card">
+
+        <p>
+            Smart Water Tank Management System is an IoT-based
+            project designed to monitor water levels and control
+            a water pump remotely.
+        </p>
+
+        <p>
+            The system uses ESP32 and a water level sensor
+            to monitor the tank and help prevent overflow.
+        </p>
+
+        <p>
+            Users can view water level, control the pump,
+            and receive alerts through a web dashboard.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>Smart Water Tank Management System</p>
+
+    <p>IoT Project 2026</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
