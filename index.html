@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Water Tank Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Smart Water Tank Management</h1>
+<p>IoT Based Water Monitoring System</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#about">About</a>
+</nav>
+<section id="home" class="hero">
+<h2>Welcome to Smart Water Tank System</h2>
+
+<p>
+Monitor your water tank level easily and efficiently using IoT technology.
+</p>
+
+<a href="#dashboard" class="btn">View Dashboard</a>
+</section>
+
+<section id="dashboard">
+<h2>Water Tank Dashboard</h2>
+
+<div class="container">
+
+<div class="card">
+<h3>Water Level</h3>
+
+<div class="tank">
+<div id="water"></div>
+<span id="percentage">0%</span>
+</div>
+
+<p id="status">Tank Status: Waiting...</p>
+</div>
+<div class="card">
+<h3>Sensor Readings</h3>
+
+<p>Distance:
+<strong id="distance">-- cm</strong>
+</p>
+
+<p>Water Height:
+<strong id="height">-- cm</strong>
+</p>
+
+<p>Water Percentage:
+<strong id="level">-- %</strong>
+</p>
+</div>
+
+<div class="card">
+<h3>Connection Status</h3>
+
+<p id="connection">Waiting for ESP32...</p>
+
+<p>Last Update:</p>
+<strong id="lastUpdate">--</strong>
+</div>
+
+</div>
+</section>
+<section id="about">
+<h2>About the Project</h2>
+
+<p>
+Smart Water Tank Management is an IoT project designed to monitor water levels using an ESP32 and an ultrasonic sensor.
+</p>
+</section>
+
+<footer>
+<p>Smart Water Tank Management System</p>
+
+<p>ESP32 | IoT | HTML | CSS | JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
