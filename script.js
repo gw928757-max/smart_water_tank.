@@ -265,3 +265,68 @@ setInterval(function() {
     checkPumpProtection();
 
 }, 5000);
+/* New Desired Water Level Control */
+
+let desiredLevelNew = 70;
+let targetAlertSentNew = false;
+
+function setDesiredWaterLevelNew() {
+
+    let input = document.getElementById("desiredWaterLevel");
+
+    let value = Number(input.value);
+
+    if (!Number.isFinite(value) || value < 1 || value > 100) {
+
+        alert("Please enter a level between 1 and 100.");
+
+        return;
+    }
+
+    desiredLevelNew = value;
+
+    targetAlertSentNew = false;
+
+    document.getElementById("newTargetDisplay").textContent =
+        desiredLevelNew + "%";
+
+    document.getElementById("newTargetMessage").textContent =
+        "Target saved. Waiting for water to reach " +
+        desiredLevelNew + "%.";
+
+    checkDesiredWaterLevelNew();
+}
+     function checkDesiredWaterLevelNew() {
+
+    if (waterLevel >= desiredLevelNew && !targetAlertSentNew) {
+
+        targetAlertSentNew = true;
+
+        document.getElementById("newTargetMessage").textContent =
+            "TARGET REACHED! Water level is " +
+            waterLevel + "%. Please stop the pump.";
+
+        sendPhoneNotification(
+            "Smart Water Tank",
+            "Your desired water level has been reached! " +
+            "Water is at " + waterLevel +
+            "%. Please stop the pump."
+        );
+
+    }
+
+    if (waterLevel < desiredLevelNew) {
+
+        targetAlertSentNew = false;
+
+    }
+}
+
+
+// Check level regularly
+setInterval(function() {
+
+    checkDesiredWaterLevelNew();
+
+}, 2000);
+        
