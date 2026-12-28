@@ -440,3 +440,95 @@ footer {
         flex-direction: column;
     }
 }
+/* Dark Water Tank Theme */
+
+body {
+    background: #080d18;
+    color: #e2e8f0;
+}
+
+header {
+    background: #050914;
+}
+
+.hero {
+    background: linear-gradient(135deg, #080d18, #142344);
+}
+
+.card {
+    background: #111b2e;
+    color: #e2e8f0;
+    border: 1px solid #263957;
+}
+
+.section h2 {
+    color: #38bdf8;
+}
+
+.card h3 {
+    color: #60a5fa;
+}
+
+.dark-control {
+    background: #080d18;
+}
+
+.dark-panel {
+    max-width: 600px;
+    margin: auto;
+    border: 1px solid #0ea5e9;
+    box-shadow: 0 0 20px rgba(14, 165, 233, 0.1);
+}
+.target-input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+#desiredWaterLevel {
+    width: 180px;
+    padding: 15px;
+    background: #080d18;
+    color: #38bdf8;
+    border: 2px solid #0284c7;
+    border-radius: 10px;
+    font-size: 22px;
+    text-align: center;
+}
+
+.target-input span {
+    color: #38bdf8;
+    font-size: 22px;
+}
+
+.dark-panel button {
+    margin: 12px;
+    background: #0284c7;
+    color: white;
+}
+
+.dark-panel button:hover {
+    background: #0369a1;
+}
+
+.newStopButton {
+    background: #dc2626 !important;
+}
+
+.newStopButton:hover {
+    background: #991b1b !important;
+}
+
+#newTargetDisplay {
+    color: #38bdf8;
+}
+
+#newTargetMessage {
+    margin: 20px 0;
+    color: #fbbf24;
+    font-weight: bold;
+}
+
+
