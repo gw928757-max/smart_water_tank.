@@ -234,3 +234,52 @@ Smart Water Tank Management is an IoT project designed to monitor water levels u
 
 </body>
 </html>
+       <!-- Dark Water Level Control -->
+<section class="section dark-control">
+
+    <h2>Desired Water Level</h2>
+
+    <div class="card dark-panel">
+
+        <h3>Choose Your Target</h3>
+
+        <p>Set the water level you want your tank to reach.</p>
+
+        <div class="target-input">
+
+            <input
+                type="number"
+                id="desiredWaterLevel"
+                min="1"
+                max="100"
+                value="70"
+                placeholder="Enter water level %"
+            >
+
+            <span>%</span>
+
+        </div>
+
+        <button onclick="setDesiredWaterLevelNew()">
+            SAVE TARGET LEVEL
+        </button>
+
+        <h3>
+            Desired Level:
+            <span id="newTargetDisplay">70%</span>
+        </h3>
+
+        <p id="newTargetMessage">
+            Waiting for water level...
+        </p>
+
+        <button
+            class="newStopButton"
+            onclick="stopPump()">
+            STOP PUMP
+        </button>
+
+    </div>
+
+</section>
+            
