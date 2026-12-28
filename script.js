@@ -330,3 +330,50 @@ setInterval(function() {
 
 }, 2000);
         
+// ===== SMART WATER TANK ALERTS =====
+
+let previousWaterLevel = null;
+
+function checkTankAlerts(level) {
+    level = Number(level);
+
+    if (!Number.isFinite(level)) return;
+
+
+    // Tank Empty Alert
+    if (level <= 0 && previousWaterLevel !== 0) {
+        sendPhoneNotification(
+            "Tank Empty!",
+            "Your water tank is empty. Please refill it."
+        );
+    }
+
+    // Low Water Alert
+    else if (level > 0 && level <= 20 &&
+             (previousWaterLevel === null || previousWaterLevel > 20)) {
+        sendPhoneNotification(
+            "Low Water Level!",
+            "Water level is below 20%."
+        );
+    }
+    // Water Increased Alert
+    if (previousWaterLevel !== null &&
+        level > previousWaterLevel + 5) {
+        sendPhoneNotification(
+            "Water Level Increased!",
+            "Water level has increased to " + level + "%."
+        );
+    }
+
+    // Tank Full Alert
+    if (level >= 100 &&
+        previousWaterLevel !== null &&
+        previousWaterLevel < 100) {
+        sendPhoneNotification(
+            "Tank Full!",
+            "Your water tank is now full."
+        );
+    }
+    // Save Previous Water Level
+    previousWaterLevel = level;
+}
